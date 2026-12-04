@@ -1,8 +1,139 @@
-body {
-  background-color: indigo;
-  color: aliceblue;
+/*
+  Josh's Custom CSS Reset
+  https://www.joshwcomeau.com/css/custom-css-reset/
+*/
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
 }
 
-img {
-  width: 100%;
+*:not(dialog) {
+  margin: 0;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  html {
+    interpolate-size: allow-keywords;
+  }
+}
+
+body {
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+
+img,
+picture,
+video,
+canvas,
+svg {
+  display: block;
+  max-width: 100%;
+}
+
+input,
+button,
+textarea,
+select {
+  font: inherit;
+}
+
+p,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  overflow-wrap: break-word;
+}
+
+p {
+  text-wrap: pretty;
+}
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  text-wrap: balance;
+}
+
+#root,
+#__next {
+  isolation: isolate;
+}
+
+body {
+  background:
+    linear-gradient(rgba(20, 12, 8, 0.62), rgba(20, 12, 8, 0.62)),
+    no-repeat center / cover url("./pizza-oven.jpg");
+  min-height: 100vh;
+  color: whitesmoke;
+  font-family: "Montserrat", "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  display: flex;
+  flex-direction: column;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-content: center;
+  gap: 24px;
+  padding: 12px 24px;
+}
+a {
+  color: whitesmoke;
+
+  &:hover {
+    color: #daa520;
+  }
+}
+header {
+  display: flex;
+  justify-content: space-between;
+  padding-top: 12px;
+}
+
+.top-nav {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: 24px;
+}
+
+.nav-btn {
+  padding: 8px 16px;
+  border: none;
+  border-radius: 50px;
+  background-color: #da7f17;
+  color: whitesmoke;
+  font-weight: bold;
+  cursor: pointer;
+
+  &:hover {
+    background-color: #f29327;
+  }
+}
+
+.content {
+  padding: 0 25vw;
+  text-align: center;
+}
+
+h1 {
+  font-size: 3.5rem;
+  margin-bottom: 24px;
+}
+
+.logo {
+  border: none;
+  background-color: transparent;
+  color: whitesmoke;
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+
+footer {
+  text-align: center;
 }
